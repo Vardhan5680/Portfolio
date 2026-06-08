@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal portfolio
 
 
@@ -29,3 +30,6 @@ git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
 ```
 
 
+=======
+# Portfolio
+>>>>>>> d56edb03957493d74217d076ecb8eef6e2f65c05
